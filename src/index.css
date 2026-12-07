@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Vazirmatn', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-display: 'Vazirmatn', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+
+    /* 2026 Sovereign Executive Luxury Palette:
+       60% Crisp Architectural Porcelain (#F8F9FB / #FFFFFF)
+       30% Sovereign Midnight Navy-Obsidian (#0A0F1D / #111827)
+       10% Burnished Champagne Gold (#9A7432 on light / #D4AF6A on dark) */
+    --bg-primary: #F8F9FB;
+    --bg-elevated: #FFFFFF;
+    --bg-glass: rgba(248, 249, 251, 0.90);
+    --text-primary: #0A0F1D;
+    --text-secondary: #475569;
+    --text-muted: #64748B;
+    --accent-primary: #9A7432;
+    --accent-secondary: #D4AF6A;
+    --border-hairline: #E2E6EE;
+    --surface-card: rgba(255, 255, 255, 0.85);
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    overflow-x: hidden;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+}
+
+.font-display-farsi {
+  font-family: 'Vazirmatn', sans-serif;
+  font-weight: 900;
+  letter-spacing: -0.035em;
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+}
+
+/* Custom minimal scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F8F9FB;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9A7432;
+}
+
+/* Subtle executive architectural sheen */
+.alabaster-atmosphere {
+  background:
+    radial-gradient(circle at 82% 10%, rgba(197, 160, 89, 0.08) 0%, transparent 48%),
+    radial-gradient(circle at 14% 75%, rgba(15, 23, 42, 0.03) 0%, transparent 52%);
+}
+
+/* Ultra-fine architectural grain overlay */
+.paper-noise-overlay {
+  background-image: radial-gradient(rgba(10, 15, 29, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Infinite marquee animation */
+@keyframes marquee-rtl {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(50%, 0, 0);
+  }
+}
+
+.animate-marquee-rtl {
+  display: flex;
+  width: max-content;
+  animation: marquee-rtl 38s linear infinite;
+}
+
+.animate-marquee-rtl:hover {
+  animation-play-state: paused;
+}
+
+/* Print stylesheet for A4 Executive Resume export */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #0A0F1D !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
+
+/* Keyboard focus ring */
+:focus-visible {
+  outline: 1.5px solid #9A7432;
+  outline-offset: 4px;
+}

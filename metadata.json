@@ -1,0 +1,6 @@
+{
+  "name": "فرهاد صدیقی — مهندس نرم‌افزار و طراح سیستم‌های وب",
+  "description": "وب‌سایت معرفی شخصی، پروژه‌های برگزیده و خلص سوانح تعاملی فرهاد صدیقی به زبان دری افغانستان.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
